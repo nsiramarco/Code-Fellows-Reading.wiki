@@ -1,4 +1,4 @@
-What is an ISO file?: 
+What is an ISO file?
 
 1. What is an ISO File?
 
